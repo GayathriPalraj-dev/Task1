@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Customer Management Mini ERP
 
 A beginner friendly customer master page built with React, Express and MongoDB. When `MONGODB_URI` is not configured, the API runs in demo mode with in-memory records. Demo records reset whenever the server restarts. MongoDB mode persists records.
@@ -93,3 +94,5 @@ IDs are returned by the create/list requests. In demo mode IDs reset on server r
 ## Small project scope
 
 This is a learning project, not a production login system. Password values are stored as provided and should not be used with real accounts. A production system must hash passwords and add authentication/authorization, stricter validation, and secure deployment settings.
+=======
+
